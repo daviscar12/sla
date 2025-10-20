@@ -250,7 +250,7 @@ const hotels = [
           <p>${hotel.location}</p>
           <p><strong>R$ ${hotel.price}</strong> - ${hotel.stars}★ - ${hotel.type}</p>
           <p>${hotel.distancia ? `Distância: ${hotel.distancia.toFixed(2)} km` : ""}</p>
-          <button>Ver oferta</button>
+          <button><a href="hoteis_informações/hotel1.php">Ver oferta</a></button>
         </div>
       `;
   

@@ -21,10 +21,10 @@
           <span class="logo21">NaHoraDoCheckIn</span>
         </div>
         <nav class="navbar-right21">
-          <a href="index.html">inicio</a>
-          <a href="pesquisa.html">Pesquisar</a>
-          <a href="about.html">Sobre Nós</a>
-          <button class="btn-login21"> <a href="login.html"><span class="material-symbols-outlined">person</span>Entrar</a>
+          <a href="index.php">inicio</a>
+          <a href="pesquisa.php">Pesquisar</a>
+          <a href="about.php">Sobre Nós</a>
+          <button class="btn-login21"> <a href="login.php"><span class="material-symbols-outlined">person</span>Entrar</a>
             
           </button>
         </nav>
@@ -96,7 +96,7 @@
                 <div class="info7-card">
                     <h3>Rio de Janeiro</h3>
                     <p>Sol, praia e diversão garantida.</p>
-                    <button><a href="Pagina_riojaneiro.html">Ver hotéis</a></button>
+                    <button><a href="Pagina_riojaneiro.php">Ver hotéis</a></button>
                 </div>
             </div>
             <div class="card7-destino">
@@ -104,7 +104,7 @@
                 <div class="info7-card">
                     <h3>Gramado</h3>
                     <p>Negócios, cultura e vida noturna.</p>
-                    <button><a href="Pagina_newyork.html">Ver Hotéis</a></button>
+                    <button><a href="Pagina_newyork.php">Ver Hotéis</a></button>
                 </div>
             </div>
             <div class="card7-destino">
@@ -178,7 +178,7 @@
             </p>
             </div>
             <div class="cta-buttons7">
-              <button class="btn-primary7"><a href="login.html">Entrar / Registrar</a></button>
+              <button class="btn-primary7"><a href="login.php">Entrar / Registrar</a></button>
               <button class="btn-secondary7"><a href="#">Explorar Hotéis</a></button>
             </div>
           </div>
