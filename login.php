@@ -1,5 +1,5 @@
 <?php
-// ...existing code...
+
 session_start();
 require 'Banco/config.php';
 $erro = '';
@@ -51,7 +51,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['login'])) {
 
   <main class="main22">
     <h2>Bem-vindo ao <span class="highlight22">NaHoraDoCheckIn</span></h2>
-    <p>Entre ou <a href="register.php">cadastre-se</a> para encontrar os melhores hotéis</p>
+    <p>Entre ou <a href="cadastro.php">cadastre-se</a> para encontrar os melhores hotéis</p>
 
     <div class="form-wrapper21">
       <div class="form-messages">
@@ -76,9 +76,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['login'])) {
     </div>
   </main>
 
-  <footer class="footer21">
-    <!-- ...existing code... -->
-  </footer>
+ <?php include 'banco/footer.php'; ?>
 
   <script src="assets/js/login.js"></script>
 </body>

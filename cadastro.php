@@ -28,7 +28,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['register'])) {
                 $_SESSION['usuario_nome'] = $nome;
                 $_SESSION['usuario_email'] = $email;
                 $sucesso = "Cadastro realizado com sucesso! Você já está logado.";
-                // header('Location: dashboard.php'); exit; // descomente para redirecionar
             } else {
                 $erro = "Erro ao cadastrar!";
             }
@@ -71,7 +70,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['register'])) {
         <?php endif; ?>
       </div>
 
-      <form id="registerForm" class="form21" method="POST" action="register.php">
+      <form id="registerForm" class="form21" method="POST" action="sucesso.php">
         <input type="hidden" name="register" value="1">
         <label>Email</label>
         <input type="email" placeholder="seu@email.com" name="email" required />
@@ -90,8 +89,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['register'])) {
     </div>
   </main>
 
-  <footer class="footer21">
-    <!-- ...existing code... -->
-  </footer>
+ <?php include 'banco/footer.php'; ?>
 </body>
 </html>
